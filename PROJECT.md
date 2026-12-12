@@ -19,11 +19,11 @@ State the important data issues, how you handled them, split strategy and sizes,
 
 ## Metric, baseline, and experiments
 
-Justify the metric and its direction. Describe the baseline and trained model and give comparable validation results. For B or A level, describe your tuning or improvement experiment and explain how you chose the final approach.
+Justify the metric and its direction. Describe the baseline and trained model and give comparable validation results. For B or A level, document both model families, the settings compared, scores by validation fold or window, how results varied, and how you chose the final approach.
 
 ## Final result and limitations
 
-Report held-out performance and the evaluation setup. Link to the supporting chart or error analysis and explain at least one failure case or limitation. Add a Kaggle result link if applicable.
+Report held-out performance and the evaluation setup. Link to the supporting chart or error analysis and explain at least one failure case or limitation. For B or A level, report the error comparison and sample sizes for at least two meaningful groups or ranges. Add a Kaggle result link if applicable.
 
 ## Reproduction steps
 
@@ -39,4 +39,4 @@ Link your deck or demo outline within the repository.
 
 ## Related machine learning paper (A level)
 
-Give the citation and link, the research question, the main method, a key result or limitation, and the idea that connects to your project. For B or D level, mark this section `N/A`.
+Give the citation and link, the research question, the main method, and a key result or limitation. Describe the idea you implemented or adapted and your hypothesis. Link to the code and show results with and without the idea, including the robustness check. Explain what your results say about the paper's findings in your setting. For B or D level, mark this section `N/A`.
