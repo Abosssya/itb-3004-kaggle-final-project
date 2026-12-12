@@ -3,11 +3,10 @@
 ## Submission details
 
 - Project title:
-- Course pseudonym:
 - Kaggle competition or dataset URL:
 - Repository URL:
 
-Include the final commit SHA in your submission message after committing this file.
+Follow the submission steps in [README.md](README.md).
 
 ## Prediction task and data
 
