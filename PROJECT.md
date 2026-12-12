@@ -3,6 +3,7 @@
 ## Submission details
 
 - Project title:
+- Target level (A, B, or D):
 - Kaggle competition or dataset URL:
 - Repository URL:
 
@@ -18,7 +19,7 @@ State the important data issues, how you handled them, split strategy and sizes,
 
 ## Metric, baseline, and experiments
 
-Justify the metric and its direction. Describe the baseline, trained model, and tuning or improvement experiment. List comparable validation results and explain how you chose the final approach.
+Justify the metric and its direction. Describe the baseline and trained model and give comparable validation results. For B or A level, describe your tuning or improvement experiment and explain how you chose the final approach.
 
 ## Final result and limitations
 
@@ -35,3 +36,7 @@ Credit Kaggle notebooks, libraries, external code, and other assistance. Explain
 ## Defence materials
 
 Link your deck or demo outline within the repository.
+
+## Related machine learning paper (A level)
+
+Give the citation and link, the research question, the main method, a key result or limitation, and the idea that connects to your project. For B or D level, mark this section `N/A`.
