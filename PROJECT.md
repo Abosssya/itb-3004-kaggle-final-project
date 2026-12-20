@@ -5,7 +5,7 @@
 - Project title: Corporate Bankruptcy Prediction on U.S. Public Companies (1999–2018) with a Controlled SMOTE Evaluation
 - Target level (A, B, or D): A
 - Kaggle competition or dataset URL: https://www.kaggle.com/datasets/utkarshx27/american-companies-bankruptcy-prediction-dataset
-- Repository URL: 
+- Repository URL: https://github.com/Abosssya/itb-3004-kaggle-final-project
 
 Follow the submission steps in [README.md](README.md).
 
@@ -121,7 +121,7 @@ https://www.geeksforgeeks.org/ , helped with the understanding the concepts used
 3) Research Paper: SMOTE: Synthetic Minority Over-sampling Technique
 ## Defence materials
 
-Link your deck or demo outline within the repository.
+Link your deck or demo outline within the repository : https://github.com/Abosssya/itb-3004-kaggle-final-project/blob/main/DEFENCE.md
 
 ## Related machine learning paper (A level)
 
